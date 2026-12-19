@@ -8,7 +8,7 @@ import astropy.units as u
 from astropy.coordinates import SkyCoord, Angle, EarthLocation, CartesianRepresentation
 from astropy.coordinates import FK5, PrecessedGeocentric
 from astropy.coordinates import solar_system_ephemeris, get_body_barycentric
-from astropy.coordinates import get_body, get_moon, get_sun
+from astropy.coordinates import get_body  # get_sun and get_moon removed for compatibility with recent astropy
 from astropy.time import Time, TimeDelta
 from datetime import datetime
 from pytz import timezone
